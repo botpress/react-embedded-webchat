@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. It belongs to an earlier version of Webchat.
+
 # Webchat + React
 
 ## Get Started
